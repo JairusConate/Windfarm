@@ -1,0 +1,10 @@
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\bin\Debug\WindFarm2021.exe.config
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\bin\Debug\WindFarm2021.exe
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\bin\Debug\WindFarm2021.pdb
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\WindFarm.csproj.AssemblyReference.cache
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\Compx102H.WindFarmForm.resources
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\Compx102H.Properties.Resources.resources
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\WindFarm.csproj.GenerateResource.cache
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\WindFarm.csproj.CoreCompileInputs.cache
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\WindFarm2021.exe
+C:\Users\outla\Downloads\WindFarm\WindFarm\WindFarm\obj\Debug\WindFarm2021.pdb
